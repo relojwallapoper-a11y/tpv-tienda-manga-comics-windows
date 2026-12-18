@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPV para Tiendas de Cómics, Manga y Merchandising en Windows</title>
+  <meta name="description" content="Guía operativa para tiendas de manga, cómics y merchandising: búsqueda por código o descripción, control de stock, etiquetas EAN-13, tickets regalo y VeriFactu en Windows local.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://relojwallapoper-a11y.github.io/tpv-tienda-manga-comics-windows/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="TPV para Tiendas de Cómics, Manga y Merchandising en Windows">
+  <meta property="og:description" content="Organiza colecciones numeradas, controla el stock de figuras y merchandising, imprime etiquetas EAN-13 y emite tickets regalo en Windows local.">
+  <meta property="og:url" content="https://relojwallapoper-a11y.github.io/tpv-tienda-manga-comics-windows/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPV para Tiendas de Cómics, Manga y Merchandising en Windows">
+  <meta name="twitter:description" content="Búsqueda por referencia o descripción, etiquetas EAN-13, stock de merchandising, tickets regalo y VeriFactu en Windows.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "TPV para Tiendas de Cómics, Manga y Merchandising en Windows",
+    "description": "Guía práctica para tiendas de manga, cómics y merchandising sobre búsqueda por código y descripción, control de stock, etiquetas EAN-13, tickets regalo y VeriFactu en Windows.",
+    "inLanguage": "es",
+    "mainEntityOfPage": "https://relojwallapoper-a11y.github.io/tpv-tienda-manga-comics-windows/",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Carrito5 TPV Tiendas de Cómics, Manga y Merchandising",
+      "operatingSystem": "Windows",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://www.carrito5.com/tpv-tienda-manga-comics.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo evitar errores entre tomos numerados o distintas ediciones de un mismo manga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Conviene estandarizar la descripción incluyendo serie, número de tomo y editorial o edición, y apoyarse en el lector de código de barras o en búsqueda rápida por referencia en el mostrador."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué incluye el Plan Inicio gratuito de Carrito5 para una tienda de cómics y manga?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El Plan Inicio es gratuito en Windows local hasta 50 facturas al mes y mantiene ilimitados los artículos, clientes y proveedores, lo que permite dar de alta toda la librería y el merchandising desde el primer día."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuáles son los plazos vigentes de VeriFactu para librerías especializadas y tiendas de cómics?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El calendario vigente del Real Decreto 1007/2023 fija el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Cualquier referencia a un posible aplazamiento a octubre de 2028 no figura publicada de forma firme en el BOE."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #92400e);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    nav a {
+      color: #fde68a;
+      text-decoration: none;
+      margin-right: 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 {
+      margin: 0.75rem 0 0.5rem;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      line-height: 1.2;
+    }
+    main {
+      padding: 2rem 1.25rem 3rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      margin: 1.25rem 0;
+    }
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      font-size: 1.35rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1.5rem 1.25rem 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Navegación principal">
+        <a href="./">Guía TPV Manga y Cómics</a>
+        <a href="./etiquetas-merchandising-y-regalos.html">Etiquetas EAN-13, merchandising y regalos</a>
+      </nav>
+      <h1>TPV para Tiendas de Cómics, Manga y Merchandising en Windows</h1>
+      <p>Cómo buscar tomos y figuras al instante por código, referencia o descripción, controlar el stock de novedades semanales, etiquetar importaciones con EAN-13 y emitir tickets regalo en Windows local.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>El mostrador otaku y de cómic: miles de tomos numerados y novedades semanales</h2>
+      <p>En una tienda especializada en manga, cómic y merchandising conviven cientos de volúmenes de una misma serie —con tomos sueltos, ediciones integrales y reimpresiones— junto con figuras de colección o cofres especiales donde pocas ventas al día ya representan un peso importante en la caja porque cada venta pesa mucho. Cuando el cliente pregunta por un número concreto o un artículo de vitrina sin caja estándar, el mostrador necesita localizar la ficha en segundos y mantener el stock al día.</p>
+      <p>Trabajar con un <a href="https://www.carrito5.com/tpv-tienda-manga-comics.html">TPV Carrito5 para tiendas de manga, cómics y merchandising</a> en Windows local permite buscar artículos por código, referencia o descripción, usar lector de códigos de barras, generar etiquetas EAN-13 y emitir tickets regalo desde el ordenador del mostrador.</p>
+      <div class="callout">
+        <strong>Regla de catálogo:</strong> incluye siempre el título de la colección, el número de tomo y la edición en el nombre visible del artículo (por ejemplo, <em>Serie X · Tomo 14 · Edición Integral</em>) para evitar errores al cobrar o consultar estantería.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Organización práctica del stock y la caja</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo de artículo</th>
+            <th>Criterio en el TPV</th>
+            <th>Beneficio en tienda</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tomos de manga y grapas</td>
+            <td>Búsqueda por código ISBN/EAN, referencia o descripción numerada</td>
+            <td>Cobro rápido de colecciones y control real de números agotados</td>
+          </tr>
+          <tr>
+            <td>Figuras, tazas y pósters</td>
+            <td>Separación por franquicia y control de stock por unidad</td>
+            <td>Visibilidad inmediata de piezas de escaparate o últimas unidades</td>
+          </tr>
+          <tr>
+            <td>Artículos de importación o sin código</td>
+            <td>Generación e impresión de etiquetas EAN-13 propias</td>
+            <td>Paso ágil por lector de barras en mostrador</td>
+          </tr>
+          <tr>
+            <td>Compras para regalo</td>
+            <td>Emisión de ticket regalo vinculado a la venta original</td>
+            <td>Cambios cómodos sin mostrar precios ni descuadrar la caja</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Este enfoque basado en miles de referencias pequeñas y control ágil en caja comparte muchas necesidades con la <a href="https://www.carrito5.com/tpv-tienda-manualidades.html">gestión de catálogos con miles de referencias pequeñas y artículos de afición</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>VeriFactu, hardware en Windows local y licencias</h2>
+      <p>Para preparar la facturación del comercio conviene atenerse a los plazos oficiales vigentes. Conforme al <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840" rel="noopener">Real Decreto 1007/2023 (VeriFactu)</a>, la normativa fija el <strong>1 de enero de 2027</strong> para sociedades y el <strong>1 de julio de 2027</strong> para autónomos. Si circulan informaciones sobre un posible aplazamiento a octubre de 2028, ten presente que esa prórroga no figura publicada de forma firme en el BOE.</p>
+      <ul>
+        <li><strong>Plan Inicio gratis:</strong> uso en Windows local sin cuota mensual hasta <strong>50 facturas al mes</strong>, manteniendo <strong>artículos, clientes y proveedores ilimitados</strong> para dar de alta toda la colección de manga y merchandising o operar en tiendas con pocas ventas al día.</li>
+        <li><strong>Licencia perpetua en Windows local:</strong> pago único de <strong>333 EUR</strong> para instalar el programa en el ordenador de mostrador junto con lector de código de barras e impresora de tickets sin suscripciones mensuales.</li>
+        <li><strong>Alternativa en la nube (Cuanube):</strong> modalidad opcional por <strong>99,99 EUR/mes</strong> si prefieres entorno cloud.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Preguntas frecuentes en tiendas de manga y cómics</h2>
+      <ul>
+        <li><strong>¿Cómo se etiquetan artículos que llegan de proveedor sin código EAN legible?</strong> Generando etiquetas EAN-13 desde el propio catálogo para pegarlos en fundas, láminas o figuras. Ampliamos el proceso en <a href="./etiquetas-merchandising-y-regalos.html">la guía de etiquetas EAN-13, merchandising y regalos</a>.</li>
+        <li><strong>¿El Plan Inicio gratuito limita el número de tomos o figuras?</strong> No: los artículos, clientes y proveedores son ilimitados, con límite únicamente en hasta 50 facturas mensuales.</li>
+        <li><strong>¿Funciona si falla internet en el local o durante una campaña fuerte?</strong> Al ejecutarse como software de escritorio en Windows local, la búsqueda de referencias y el cobro siguen activos en el equipo del comercio.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Guía técnica independiente para tiendas de cómics, manga y merchandising · <a href="./etiquetas-merchandising-y-regalos.html">Ver anexo de etiquetas y regalos</a></p>
+  </footer>
+</body>
+</html>
