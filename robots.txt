@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://relojwallapoper-a11y.github.io/tpv-tienda-manga-comics-windows/sitemap.xml
